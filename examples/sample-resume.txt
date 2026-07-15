@@ -1,0 +1,20 @@
+MAYANK SINGH
+AI Engineer
+
+SUMMARY
+Python developer building practical machine-learning and automation products.
+
+SKILLS
+Python, FastAPI, Docker, PostgreSQL, PyTorch, machine learning, GitHub Actions
+
+EXPERIENCE
+Built and deployed a document-processing API that handled 10,000 files.
+Automated testing with GitHub Actions and reduced release time by 40%.
+Improved inference latency by 25% through batching and profiling.
+
+PROJECTS
+Developed a RAG assistant that answers questions over private documents.
+
+EDUCATION
+Bachelor of Computer Applications
+

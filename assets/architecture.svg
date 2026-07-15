@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">AI Resume Analyzer architecture</title>
+  <desc id="desc">Resume and job description flow through private parsing and explainable scoring to a dashboard and PDF report.</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#111827"/><stop offset=".55" stop-color="#3730a3"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs>
+  <rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial" fill="#fff">
+    <text x="55" y="70" font-size="34" font-weight="700">Privacy-first analysis pipeline</text>
+    <text x="55" y="105" font-size="18" fill="#c7d2fe">Deterministic scoring · No external AI provider · In-memory files</text>
+  </g>
+  <g font-family="Segoe UI,Arial" text-anchor="middle">
+    <g><rect x="55" y="165" width="200" height="130" rx="18" fill="#fff" opacity=".97"/><text x="155" y="215" font-size="21" font-weight="700" fill="#111827">Resume + role</text><text x="155" y="250" font-size="16" fill="#475569">PDF or pasted text</text></g>
+    <path d="M270 230h95" stroke="#67e8f9" stroke-width="6"/><path d="m365 230-18-12v24z" fill="#67e8f9"/>
+    <g><rect x="380" y="145" width="265" height="170" rx="18" fill="#fff" opacity=".97"/><text x="512" y="200" font-size="21" font-weight="700" fill="#111827">Explainable engine</text><text x="512" y="237" font-size="16" fill="#475569">Keywords · Structure</text><text x="512" y="264" font-size="16" fill="#475569">Impact · Readability</text></g>
+    <path d="M660 230h95" stroke="#67e8f9" stroke-width="6"/><path d="m755 230-18-12v24z" fill="#67e8f9"/>
+    <g><rect x="770" y="165" width="180" height="130" rx="18" fill="#fff" opacity=".97"/><text x="860" y="215" font-size="21" font-weight="700" fill="#111827">Dashboard</text><text x="860" y="250" font-size="16" fill="#475569">Actionable gaps</text></g>
+    <path d="M965 230h70" stroke="#67e8f9" stroke-width="6"/><path d="m1035 230-18-12v24z" fill="#67e8f9"/>
+    <g><rect x="1050" y="165" width="100" height="130" rx="18" fill="#fff" opacity=".97"/><text x="1100" y="215" font-size="19" font-weight="700" fill="#111827">PDF</text><text x="1100" y="248" font-size="15" fill="#475569">Report</text></g>
+  </g>
+</svg>
